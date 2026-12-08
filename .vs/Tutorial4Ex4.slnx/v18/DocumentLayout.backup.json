@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\bikki\\source\\repos\\Tutorial4Ex4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A427B65B-C948-4131-814D-FBE15BBF5576}|Tutorial4Ex4\\Tutorial4Ex4.csproj|c:\\users\\bikki\\source\\repos\\tutorial4ex4\\tutorial4ex4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A427B65B-C948-4131-814D-FBE15BBF5576}|Tutorial4Ex4\\Tutorial4Ex4.csproj|solutionrelative:tutorial4ex4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A427B65B-C948-4131-814D-FBE15BBF5576}|Tutorial4Ex4\\Tutorial4Ex4.csproj|C:\\Users\\bikki\\source\\repos\\Tutorial4Ex4\\tutorial4ex4\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A427B65B-C948-4131-814D-FBE15BBF5576}|Tutorial4Ex4\\Tutorial4Ex4.csproj|solutionrelative:tutorial4ex4\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\bikki\\source\\repos\\Tutorial4Ex4\\Tutorial4Ex4\\Customer.cs",
+              "RelativeDocumentMoniker": "Tutorial4Ex4\\Customer.cs",
+              "ToolTip": "C:\\Users\\bikki\\source\\repos\\Tutorial4Ex4\\Tutorial4Ex4\\Customer.cs",
+              "RelativeToolTip": "Tutorial4Ex4\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T01:21:00.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\bikki\\source\\repos\\Tutorial4Ex4\\Tutorial4Ex4\\Program.cs",
+              "RelativeDocumentMoniker": "Tutorial4Ex4\\Program.cs",
+              "ToolTip": "C:\\Users\\bikki\\source\\repos\\Tutorial4Ex4\\Tutorial4Ex4\\Program.cs",
+              "RelativeToolTip": "Tutorial4Ex4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T01:19:26.29Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+C:\Users\bikki\source\repos\Tutorial4Ex4\Tutorial4Ex4\bin\Debug\Tutorial4Ex4.exe.config
+C:\Users\bikki\source\repos\Tutorial4Ex4\Tutorial4Ex4\bin\Debug\Tutorial4Ex4.exe
+C:\Users\bikki\source\repos\Tutorial4Ex4\Tutorial4Ex4\bin\Debug\Tutorial4Ex4.pdb
+C:\Users\bikki\source\repos\Tutorial4Ex4\Tutorial4Ex4\obj\Debug\Tutorial4Ex4.csproj.AssemblyReference.cache
+C:\Users\bikki\source\repos\Tutorial4Ex4\Tutorial4Ex4\obj\Debug\Tutorial4Ex4.csproj.CoreCompileInputs.cache
+C:\Users\bikki\source\repos\Tutorial4Ex4\Tutorial4Ex4\obj\Debug\Tutorial4Ex4.exe
+C:\Users\bikki\source\repos\Tutorial4Ex4\Tutorial4Ex4\obj\Debug\Tutorial4Ex4.pdb
